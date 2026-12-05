@@ -18,6 +18,10 @@ endpoints:
       forcePrompt: false
       modelDisplayLabel: "NVIDIA"
 
+mcpSettings:
+  allowedDomains:
+    - "https://githubcopilot.com"
+
 mcpServers:
   github:
     type: streamable-http
