@@ -5,15 +5,15 @@ endpoints:
   custom:
     - name: "NVIDIA"
       apiKey: "${NVIDIA_API_KEY}"
-      baseURL: "https://nvidia.com"
+      baseURL: "https://integrate.api.nvidia.com/v1"
       models:
         default:
+          - "thinkingmachines/inkling-2-small"
           - "meta/llama-3.3-70b-instruct"
           - "qwen/qwen2.5-coder-32b-instruct"
-          - "deepseek-ai/deepseek-r1"
         fetch: true
       titleConvo: true
-      titleModel: "meta/llama-3.3-70b-instruct"
+      titleModel: "thinkingmachines/inkling-2-small"
       summarize: false
       forcePrompt: false
       modelDisplayLabel: "NVIDIA"
