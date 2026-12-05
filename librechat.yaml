@@ -20,10 +20,7 @@ endpoints:
 
 mcpServers:
   github:
-    type: stdio
-    command: npx
-    args:
-      - "-y"
-      - "@modelcontextprotocol/server-github"
-    env:
-      GITHUB_PERSONAL_ACCESS_TOKEN: "${GITHUB_TOKEN}"
+    type: streamable-http
+    url: "https://githubcopilot.com"
+    headers:
+      Authorization: "Bearer ${GITHUB_TOKEN}"
