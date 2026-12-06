@@ -21,12 +21,12 @@ endpoints:
 
 mcpSettings:
   allowedDomains:
-    - "https://githubcopilot.com"
+    - "https://api.githubcopilot.com"
 
 mcpServers:
   github:
     type: streamable-http
-    url: "https://githubcopilot.com"
+    url: "https://api.githubcopilot.com/mcp/"
     headers:
       Authorization: "Bearer ${GITHUB_TOKEN}"
 
