@@ -2,9 +2,6 @@ version: 1.2.1
 cache: true
 
 endpoints:
-  # Added: Enables Human-in-the-Loop approval prompts before tools run
-  agents:
-    toolApproval: always
 
   custom:
     - name: "NVIDIA"
@@ -33,11 +30,10 @@ mcpServers:
     headers:
       Authorization: "Bearer ${GITHUB_TOKEN}"
 
- # Added: Gives your agent a workspace to create files, install npm packages, and run Node.js
   desktop-commander:
     type: stdio
     command: npx
     args:
       - -y
       - "@wonderwhy-er/desktop-commander"
-    serverInstructions: "Always create and work inside /tmp/workspace so files are clean and isolated. Never modify LibreChat's own app files."      
+    serverInstructions: "Always create and work inside /tmp/workspace so files are clean and isolated. Never modify LibreChat's own app files." 
